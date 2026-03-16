@@ -1,0 +1,455 @@
+/* ----------------------
+    FEUILLE DE STYLE CSS
+    POUR LES 3 PAGES
+    ---------------------- */
+
+/* Import de la police Libertinus Sans depuis Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Libertinus+Sans&display=swap');
+
+/* AJOUT POUR LE DÉFILEMENT FLUIDE */
+html {
+    scroll-behavior: smooth; 
+}
+
+/* ----------------------
+    Styles généraux
+    ---------------------- */
+
+body {
+    background-color: #F7F4EF; /* couleur principale du site */
+    color: #1B1815; /* couleur du texte par défaut */
+    font-family: 'Segoe UI', sans-serif;
+    line-height: 1.9;
+    margin: 0;
+    padding: 0;
+}
+
+
+/* Liens */
+
+p a {
+    text-decoration: underline;  /* souligné */
+    color: #1B1815;              /* couleur du texte */
+}
+
+p a:hover {
+    color: #9E846C;              /* couleur au survol */
+}
+a {
+    color: #1B1815;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* ----------------------
+    Navigation
+    ---------------------- */
+
+nav {
+    background-color: #EDE6DB; /* un ton clair pour le menu */
+    padding: 15px;
+    text-align: center; /* centre aussi le titre du nav */
+}
+
+nav h2 {
+    font-size: 1.2em;
+    margin-bottom: 10px;
+    color: #1B1815;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    gap: 20px;
+    justify-content: center; /* NAVIGATION CENTRE */
+    align-items: center;
+}
+
+nav li {
+    display: inline;
+}
+
+nav li a {
+    padding: 5px 13px;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+nav li a:hover {
+    background-color: #9E846C;
+    color: #FFFFFF;
+}
+
+nav a {
+    font-weight: bold;
+    color: #1B1815;
+    font-size: 18px;
+}
+
+/* ----------------------
+    Header (En-tête)
+    ---------------------- */
+.header-index {
+    background-image: url("backgroundaccueil.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    height: 60vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    color: white;
+    text-align: center;
+}
+
+
+header {
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    font-family: 'Gill Sans MT ', sans-serif;
+    padding: 25px;
+    font-size: 2.8em;
+    color: #1B1815;
+    margin-bottom: 0px;
+    padding-top: 25px;
+}
+
+header p.intro1 {
+    font-style: italic;
+    padding: 0px;
+    font-family: 'Libertinus Sans', sans-serif;
+    font-size: 23px;
+    color: #1B1815;
+    margin-top: -30px;
+}
+
+header p.intro2, header p.intro3 {
+    font-style: italic;
+    font-family: 'Libertinus Sans', sans-serif;
+    font-size: 1.1em;
+    color: #1B1815;
+}
+
+
+/* --------------------------------------
+   Styles spécifiques à la page d'accueil
+   -------------------------------------- */
+
+/* -------- Bloc d'introduction Encadré (Nouveau style) -------- */
+#intro-accueil {
+    background-color: #FFFFFF; /* fond blanc */
+    color: #1B1815; /* écriture noire */
+    max-width: 800px; 
+    margin: 40px auto; /* centre le bloc horizontalement */
+    padding: 30px; /* encadrement intérieur */
+    border-radius: 10px; /* coins arrondis */
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1); /* ombre légère pour effet 3D */
+    text-align: center; /* Centre le contenu du bloc */
+}
+
+#intro-accueil .titre-accueil { 
+    /* Style pour le titre "Bonjour et bienvenue !" dans l'encadré */
+    font-family: 'Libertinus Sans', sans-serif; 
+    color: #1B1815; 
+    font-size: 2em;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+#intro-accueil p.bienvenue {
+    /* Style pour le paragraphe de bienvenue dans l'encadré */
+    font-family: 'montserrat', sans-serif;
+    font-size: 1em;
+    margin-bottom: 25px; /* Espace avant le bouton */
+    color: #1B1815;
+}
+
+section p.btn-center {
+    text-align: center; /* Centre le paragraphe qui contient le bouton */
+}
+
+
+/* ----------------------
+    Sections et articles
+    ---------------------- */
+
+section {
+    padding: 20px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+article {
+    padding: 0;
+    margin: 0;
+}
+
+/* CORRECTION : Tous les paragraphes dans article alignés à gauche */
+article p {
+    margin-left: 0 !important;
+    padding-left: 0 !important;
+    text-indent: 0 !important;
+}
+
+h1.titre1 {
+    font-family: 'Century Gothic', sans-serif;
+    font-size: 2.3em;
+    color: #1B1815;
+    margin-top: 20px;
+}
+
+h2.sous-titre {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.8em;
+    color: #9E846C;
+    margin-top: 15px;
+}
+
+article h2 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.8em;
+    color: #9E846C;
+    margin-top: 15px;
+    margin-left: 0;
+    padding-left: 0;
+}
+
+article h3 {
+    font-size: 1.3em;
+    color: #9E846C;
+    margin-top: 15px;
+}
+
+p {
+    font-size: 1em;
+    color: #1B1815;
+    margin-bottom: 15px;
+}
+
+/* ----------------------
+    Boutons
+    ---------------------- */
+
+button {
+    background-color: #9E846C;
+    color: #FFFFFF;
+    border: 0;
+    padding: 10px 20px;
+    font-family: 'Libertinus Sans', sans-serif;
+    font-size: 1em;
+    cursor: pointer;
+    border-radius: 5px;
+    margin: 1.5em;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+button:hover {
+    opacity: 0.9;
+}
+
+.nav-pages button {
+    background-color: #9E846C;
+}
+
+/* ----------------------
+    Listes
+    ---------------------- */
+
+ul, ol {
+    margin-left: 20px;
+    margin-bottom: 15px;
+}
+
+/* ----------------------
+    Tableaux
+    ---------------------- */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+th, td {
+    border: 1px solid #1B1815;
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background-color: #EDE6DB;
+    color: #1B1815;
+}
+
+/* ----------------------
+    Footer
+    ---------------------- */
+
+footer {
+    background-color: #1B1815;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 15px;
+    font-size: 0.9em;
+}
+
+footer p, footer a {
+    color: #FFFFFF;
+    margin: 5px 0;
+}
+
+footer a:hover {
+    opacity: 0.8;
+}
+
+/* ----------------------
+    Ancre "vers le haut"
+    ---------------------- */
+
+/* ----------------------
+   Bouton "Retour en haut" (Flèche Fixe)
+   ---------------------- */
+
+.back-to-top {
+    /* Positionnement fixe dans le coin inférieur droit */
+    position: fixed;
+    bottom: 20px; 
+    right: 20px; 
+    
+    /* Design visuel */
+    background-color: #9E846C; /* Couleur du bouton, assortie à vos autres éléments */
+    color: #FFFFFF; /* Flèche en blanc */
+    
+    /* Taille et forme du cercle */
+    width: 45px;
+    height: 45px;
+    line-height: 45px; /* Centrage vertical du symbole */
+    text-align: center; /* Centrage horizontal du symbole */
+    border-radius: 50%; /* Rendre le bouton circulaire */
+    
+    /* Style de la flèche */
+    font-size: 1.5em; 
+    font-weight: bold;
+    text-decoration: none; /* Supprimer le soulignement des liens */
+    
+    /* Assurer qu'il est visible au-dessus des autres éléments */
+    z-index: 1000;
+    
+    transition: background-color 0.3s ease, opacity 0.3s ease;
+}
+
+/* Effet au survol (optionnel mais recommandé) */
+.back-to-top:hover {
+    background-color: #1B1815; /* Devient plus foncé au survol */
+    opacity: 0.9;
+}
+
+/* ----------------------
+   Image entre le header et la 1re section (Page 2)
+   ---------------------- */
+.image-page2 {
+    width: 100%;
+    text-align: center;
+    margin: 30px 0;
+}
+
+.image-page2 img {
+    width: 100%;
+    max-width: 900px;
+    height: auto;
+    border-radius: 10px;
+    display: block;
+    margin: 0 auto;
+}
+/* Style pour la légende (figcaption) */
+figcaption.legende-image {
+    display: block; 
+    font-size: 0.8em; 
+    font-style: italic;
+    color: #9E846C; 
+    text-align: right; /* Aligne la légende à droite de l'image (dans l'espace de 900px) */
+    padding-right: 20px; /* Ajoute un petit espace à droite pour la lisibilité */
+    margin-top: 5px; 
+}
+
+/* ----------------------
+   Image entre le header et la 1re section (Page 3)
+   ---------------------- */
+.image-page3 {
+    width: 100%;
+    text-align: center;
+    margin: 30px 0;
+}
+
+.image-page3 img {
+    width: 100%;
+    max-width: 900px;
+    height: auto;
+    border-radius: 10px;
+    display: block;
+    margin: 0 auto;
+}
+
+/* ----------------------
+   Styles pour les images flottantes dans les articles
+   ---------------------- */
+.img-flottante-droite {
+    float: right; /* L'image flotte à droite */
+    width: 30%; /* L'image prend 30% de la largeur du conteneur (article) */
+    max-width: 250px; /* Limite la taille en pixels pour les grands écrans */
+    height: auto;
+    /* Marge: Haut (0) Droite (0) Bas (15px) Gauche (20px pour espacer le texte) */
+    margin: 0 0 15px 20px; 
+    border-radius: 10px; 
+}
+
+/* ----------------------
+   Styles pour la vidéo flottante page parcours (lecture2.mp4)
+   ---------------------- */
+.video-container-centre {
+    max-width: 400px; /* Agrandit la vidéo (la section article était à 900px) */
+    margin: 20px auto; /* Centre le bloc horizontalement */
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.video-container-centre video {
+    width: 100%; /* La vidéo prend toute la largeur du conteneur (800px) */
+    height: auto;
+    display: block;
+}
+/* ----------------------
+   Styles pour la video youtube (iframe) 
+   ---------------------- */
+.video-container-iframe {
+    position: relative;
+    width: 100%;
+    max-width: 900px; /* Limite la taille maximale */
+    height: 0;
+    padding-bottom: 56.25%; /* Ratio 16:9 */
+    margin: 20px auto; /* Centre le conteneur */
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.video-container-iframe iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
